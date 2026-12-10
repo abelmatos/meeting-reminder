@@ -8,7 +8,7 @@ require (
 	github.com/emersion/go-ical v0.0.0-20250609112844-439c63cef608
 	github.com/jchv/go-webview2 v0.0.0-20260205173254-56598839c808
 	github.com/teambition/rrule-go v1.8.2
-	golang.org/x/sys v0.50.0
+	golang.org/x/sys v0.51.0
 )
 
 require (
